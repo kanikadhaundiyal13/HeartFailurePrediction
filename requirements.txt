@@ -1,0 +1,10 @@
+Flask
+flask-mysqldb
+Werkzeug
+scikit-learn
+xgboost
+imblearn
+pandas
+numpy
+gunicorn
+flask-cors
